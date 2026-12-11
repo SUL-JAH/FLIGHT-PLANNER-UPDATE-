@@ -4,8 +4,7 @@
 // @version      1.6.0
 // @description  Generate GeoFS flight plans with AI, ICAO inputs, aircraft profiles, TOD calculation, and automatic GeoFS FMC import
 // @author       Sulayman Jahangir
-// @match        https://geo-fs.com*
-// @match        https://geo-fs.com*
+// @match        https://www.geo-fs.com/geofs.php?v=3.9
 // @grant        GM_xmlhttpRequest
 // @grant        GM_getValue
 // @grant        GM_setValue
